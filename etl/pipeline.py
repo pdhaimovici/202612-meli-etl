@@ -1,3 +1,4 @@
+import sys
 from datetime import datetime, timezone
 
 from google.cloud import bigquery
@@ -13,6 +14,32 @@ from etl.transform import (
 )
 
 COTIZACION_SIMULADA = 0.0007
+MODELO_OBJETIVO = "Samsung Galaxy A17"
+CODIGO_ERROR_GENERICO = "ETL-900"
+FORMATO_FECHA = "%Y-%m-%dT%H:%M:%S"
+
+
+def _ahora():
+    return datetime.now(timezone.utc).replace(tzinfo=None, microsecond=0)
+
+
+def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio,
+                      estado, extraidos, cargados, codigo_error=None):
+    fin = _ahora()
+    fila = {
+        "job_run": job_run,
+        "inicio": inicio.strftime(FORMATO_FECHA),
+        "fin": fin.strftime(FORMATO_FECHA),
+        "duracion_segundos": int((fin - inicio).total_seconds()),
+        "estado": estado,
+        "fuente": DATA_SOURCE,
+        "modelo_objetivo": MODELO_OBJETIVO,
+        "extraidos": extraidos,
+        "descartados": 0,
+        "cargados": cargados,
+        "codigo_error": codigo_error,
+    }
+    cargar_filas(cliente, proyecto, dataset, tabla, serializar([fila]))
 
 
 def correr(cargar=True):
@@ -23,59 +50,52 @@ def correr(cargar=True):
     tablas = config["tablas"]
 
     job_run = nuevo_job_run()
-    inicio = datetime.now(timezone.utc).replace(tzinfo=None, microsecond=0)
-
-    vendedores = generar_vendedores()
-    crudas = generar_publicaciones(vendedores)
-
-    precios_usd = [
-        calcular_precio_usd(
-            c["precio_publicacion"], c["moneda_publicacion"], COTIZACION_SIMULADA
-        )
-        for c in crudas
-    ]
-    limites = calcular_limites_atipicos(precios_usd)
-
-    publicaciones = [
-        transformar_publicacion(c, COTIZACION_SIMULADA, job_run, DATA_SOURCE, limites)
-        for c in crudas
-    ]
-    filas_vendedores = [
-        {**v, "job_run": job_run, "data_source": DATA_SOURCE} for v in vendedores
-    ]
-
+    inicio = _ahora()
+    cliente = None
+    extraidos = 0
     cargados = 0
-    if cargar:
-        cliente = bigquery.Client(project=proyecto)
-        cargados = cargar_filas(
-            cliente, proyecto, dataset, tablas["publicaciones"], serializar(publicaciones)
-        )
-        cargar_filas(
-            cliente, proyecto, dataset, tablas["vendedores"], serializar(filas_vendedores)
-        )
-        fin = datetime.now(timezone.utc).replace(tzinfo=None, microsecond=0)
-        control = [
-            {
-                "job_run": job_run,
-                "inicio": inicio,
-                "fin": fin,
-                "duracion_segundos": int((fin - inicio).total_seconds()),
-                "estado": "SUCCESS",
-                "fuente": DATA_SOURCE,
-                "extraidos": len(crudas),
-                "descartados": 0,
-                "cargados": cargados,
-                "codigo_error": None,
-            }
-        ]
-        for fila in control:
-            fila["inicio"] = fila["inicio"].strftime("%Y-%m-%dT%H:%M:%S")
-            fila["fin"] = fila["fin"].strftime("%Y-%m-%dT%H:%M:%S")
-        cargar_filas(
-            cliente, proyecto, dataset, tablas["control_corridas"], serializar(control)
-        )
 
-    return {"job_run": job_run, "extraidos": len(crudas), "cargados": cargados}
+    try:
+        vendedores = generar_vendedores()
+        crudas = generar_publicaciones(vendedores)
+        extraidos = len(crudas)
+
+        precios_usd = [
+            calcular_precio_usd(
+                c["precio_publicacion"], c["moneda_publicacion"], COTIZACION_SIMULADA
+            )
+            for c in crudas
+        ]
+        limites = calcular_limites_atipicos(precios_usd)
+
+        listings = [
+            transformar_publicacion(c, COTIZACION_SIMULADA, job_run, DATA_SOURCE, limites)
+            for c in crudas
+        ]
+
+        if cargar:
+            cliente = bigquery.Client(project=proyecto)
+            cargados = cargar_filas(
+                cliente, proyecto, dataset, tablas["listings"], serializar(listings)
+            )
+            estado = "EMPTY" if extraidos == 0 else "SUCCESS"
+            registrar_corrida(
+                cliente, proyecto, dataset, tablas["logs_executions"],
+                job_run, inicio, estado, extraidos, cargados,
+            )
+    except Exception as error:
+        if cargar and cliente is not None:
+            try:
+                registrar_corrida(
+                    cliente, proyecto, dataset, tablas["logs_executions"],
+                    job_run, inicio, "FAILED", extraidos, cargados,
+                    codigo_error=getattr(error, "codigo", CODIGO_ERROR_GENERICO),
+                )
+            except Exception:
+                print("No se pudo registrar la corrida fallida", file=sys.stderr)
+        raise
+
+    return {"job_run": job_run, "extraidos": extraidos, "cargados": cargados}
 
 
 if __name__ == "__main__":
