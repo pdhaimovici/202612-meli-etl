@@ -1,3 +1,5 @@
+import requests
+
 from etl.http_client import get_registrado
 
 
@@ -5,6 +7,29 @@ class ErrorExtraccion(Exception):
     def __init__(self, codigo, mensaje):
         super().__init__(mensaje)
         self.codigo = codigo
+
+
+def obtener_token(config, client_id, client_secret):
+    api = config["api"]
+    try:
+        respuesta = requests.post(
+            api["base_url"] + api["endpoints"]["token"],
+            headers={"accept": "application/json"},
+            data={
+                "grant_type": "client_credentials",
+                "client_id": client_id,
+                "client_secret": client_secret,
+            },
+            timeout=api["timeout_segundos"],
+        )
+    except (requests.Timeout, requests.ConnectionError):
+        raise ErrorExtraccion("AUT-102", "Token: timeout o sin conexión")
+    if respuesta.status_code != 200:
+        raise ErrorExtraccion("AUT-101", f"Token: HTTP {respuesta.status_code}")
+    token = respuesta.json().get("access_token")
+    if not token:
+        raise ErrorExtraccion("AUT-103", "Token ausente en la respuesta")
+    return token
 
 
 def obtener_cotizacion(config, token):
