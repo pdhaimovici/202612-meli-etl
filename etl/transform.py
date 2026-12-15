@@ -9,11 +9,23 @@ def clasificar_garantia(garantia_cruda):
     return "desconocido"
 
 
-def calcular_precio_usd(precio_original, moneda_original, cotizacion_ars_usd):
-    if moneda_original == "USD":
-        return float(precio_original)
-    if moneda_original == "ARS" and cotizacion_ars_usd:
-        return round(precio_original * cotizacion_ars_usd, 2)
+def calcular_precio_usd(precio_publicacion, moneda_publicacion, cotizacion_ars_usd):
+    if precio_publicacion is None:
+        return None
+    if moneda_publicacion == "USD":
+        return round(float(precio_publicacion), 2)
+    if moneda_publicacion == "ARS" and cotizacion_ars_usd:
+        return round(precio_publicacion * cotizacion_ars_usd, 2)
+    return None
+
+
+def calcular_precio_ars(precio_publicacion, moneda_publicacion, cotizacion_ars_usd):
+    if precio_publicacion is None:
+        return None
+    if moneda_publicacion == "ARS":
+        return round(float(precio_publicacion), 2)
+    if moneda_publicacion == "USD" and cotizacion_ars_usd:
+        return round(precio_publicacion / cotizacion_ars_usd, 2)
     return None
 
 NOMBRES_LOGISTICA = {
@@ -77,23 +89,26 @@ def nuevo_job_run():
 
 
 def transformar_publicacion(crudo, cotizacion_ars_usd, job_run, data_source, limites):
-    precio_usd = calcular_precio_usd(
-        crudo["precio_original"], crudo["moneda_original"], cotizacion_ars_usd
-    )
+    moneda = crudo["moneda_publicacion"]
+    precio = crudo["precio_publicacion"]
+    precio_usd = calcular_precio_usd(precio, moneda, cotizacion_ars_usd)
     return {
         "job_run": job_run,
         "item_id": crudo["item_id"],
         "seller_id": crudo["seller_id"],
         "titulo": crudo["titulo"],
-        "moneda_original": crudo["moneda_original"],
-        "precio_original": crudo["precio_original"],
+        "moneda_publicacion": moneda,
+        "precio_publicacion": precio,
+        "tipo_cambio_ars_usd": cotizacion_ars_usd,
+        "precio_ars": calcular_precio_ars(precio, moneda, cotizacion_ars_usd),
         "precio_usd": precio_usd,
+        "es_atipico": marcar_atipico(precio_usd, *limites),
         "condicion": crudo["condicion"],
         "garantia_estado": clasificar_garantia(crudo["garantia_cruda"]),
         "garantia_cruda": crudo["garantia_cruda"],
+        "envio_modo": crudo.get("envio_modo"),
         "envio_logistica": traducir_logistica(crudo["envio_logistica"]),
         "envio_gratis": crudo["envio_gratis"],
         "ventas_declaradas": crudo["ventas_declaradas"],
-        "es_atipico": marcar_atipico(precio_usd, *limites),
         "data_source": data_source,
     }
