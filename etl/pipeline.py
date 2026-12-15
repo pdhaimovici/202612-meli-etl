@@ -1,9 +1,11 @@
+import argparse
 import sys
 from datetime import datetime, timezone
 
 from google.cloud import bigquery
 
-from etl.config import cargar_yaml, validar
+from etl.config import cargar_secretos, cargar_yaml, validar
+from etl.extract import ErrorExtraccion, obtener_cotizacion, obtener_token
 from etl.load import cargar_filas, serializar
 from etl.simulated import DATA_SOURCE, generar_publicaciones, generar_vendedores
 from etl.transform import (
@@ -16,6 +18,7 @@ from etl.transform import (
 COTIZACION_SIMULADA = 0.0007
 CODIGO_ERROR_GENERICO = "ETL-900"
 FORMATO_FECHA = "%Y-%m-%dT%H:%M:%S"
+FUENTES = {"simulada": DATA_SOURCE, "real": "API"}
 
 
 def _ahora():
@@ -24,7 +27,7 @@ def _ahora():
 
 def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio,
                       estado, modelo_objetivo, extraidos, cargados,
-                      codigo_error=None):
+                      codigo_error=None, fuente=DATA_SOURCE):
     fin = _ahora()
     fila = {
         "job_run": job_run,
@@ -32,7 +35,7 @@ def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio,
         "fin": fin.strftime(FORMATO_FECHA),
         "duracion_segundos": int((fin - inicio).total_seconds()),
         "estado": estado,
-        "fuente": DATA_SOURCE,
+        "fuente": fuente,
         "modelo_objetivo": modelo_objetivo,
         "extraidos": extraidos,
         "descartados": 0,
@@ -42,7 +45,30 @@ def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio,
     cargar_filas(cliente, proyecto, dataset, tabla, serializar([fila]))
 
 
-def correr(cargar=True):
+def _extraer_simulado(config):
+    vendedores = generar_vendedores()
+    return generar_publicaciones(vendedores), COTIZACION_SIMULADA
+
+
+def _extraer_real(config):
+    secretos = cargar_secretos()
+    token = obtener_token(
+        config, secretos["MELI_CLIENT_ID"], secretos["MELI_CLIENT_SECRET"]
+    )
+    obtener_cotizacion(config, token)
+    raise ErrorExtraccion(
+        "EXT-900", "Fuente real: falta convertir los resultados al formato de listings"
+    )
+
+
+EXTRACTORES = {"simulada": _extraer_simulado, "real": _extraer_real}
+
+
+def correr(cargar=True, fuente="simulada"):
+    if fuente not in FUENTES:
+        raise ValueError(f"Fuente desconocida: {fuente}")
+    rotulo_fuente = FUENTES[fuente]
+
     config = cargar_yaml()
     validar(config)
     proyecto = config["proyecto"]["gcp_project_id"]
@@ -57,20 +83,19 @@ def correr(cargar=True):
     cargados = 0
 
     try:
-        vendedores = generar_vendedores()
-        crudas = generar_publicaciones(vendedores)
+        crudas, cotizacion = EXTRACTORES[fuente](config)
         extraidos = len(crudas)
 
         precios_usd = [
             calcular_precio_usd(
-                c["precio_publicacion"], c["moneda_publicacion"], COTIZACION_SIMULADA
+                c["precio_publicacion"], c["moneda_publicacion"], cotizacion
             )
             for c in crudas
         ]
         limites = calcular_limites_atipicos(precios_usd)
 
         listings = [
-            transformar_publicacion(c, COTIZACION_SIMULADA, job_run, DATA_SOURCE, limites)
+            transformar_publicacion(c, cotizacion, job_run, rotulo_fuente, limites)
             for c in crudas
         ]
 
@@ -83,6 +108,7 @@ def correr(cargar=True):
             registrar_corrida(
                 cliente, proyecto, dataset, tablas["logs_executions"],
                 job_run, inicio, estado, modelo_objetivo, extraidos, cargados,
+                fuente=rotulo_fuente,
             )
     except Exception as error:
         if cargar and cliente is not None:
@@ -91,6 +117,7 @@ def correr(cargar=True):
                     cliente, proyecto, dataset, tablas["logs_executions"],
                     job_run, inicio, "FAILED", modelo_objetivo, extraidos, cargados,
                     codigo_error=getattr(error, "codigo", CODIGO_ERROR_GENERICO),
+                    fuente=rotulo_fuente,
                 )
             except Exception:
                 print("No se pudo registrar la corrida fallida", file=sys.stderr)
@@ -100,4 +127,8 @@ def correr(cargar=True):
 
 
 if __name__ == "__main__":
-    print(correr(cargar=False))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--fuente", choices=sorted(FUENTES), default="simulada")
+    parser.add_argument("--cargar", action="store_true")
+    args = parser.parse_args()
+    print(correr(cargar=args.cargar, fuente=args.fuente))
