@@ -1,0 +1,25 @@
+proyecto:
+  gcp_project_id: "202612-meli-etl"
+  dataset: "meli"
+
+mercadolibre:
+  site_id: "MLA"
+  categoria: "MLA1055"
+  busqueda: "samsung galaxy s24"
+  condicion_nueva_id: "2230284"
+
+extraccion:
+  tamano_pagina: 50
+  tamano_lote_detalle: 20
+  max_registros_por_corrida: 1000
+
+reintentos:
+  maximo: 5
+  espera_base_segundos: 1
+  espera_maxima_segundos: 30
+
+tablas:
+  publicaciones: "publicaciones"
+  vendedores: "vendedores"
+  cotizaciones: "cotizaciones"
+  control_corridas: "control_corridas"
