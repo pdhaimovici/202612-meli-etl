@@ -7,12 +7,32 @@ mercadolibre:
   categoria: "MLA1055"
   busqueda: "samsung galaxy A17"
   condicion_nueva_id: "2230284"
+  condicion_valor: "new"
   modelo_objetivo: "Samsung Galaxy A17"
+
+api:
+  base_url: "https://api.mercadolibre.com"
+  timeout_segundos: 30
+  endpoints:
+    token: "/oauth/token"
+    cotizacion: "/currency_conversions/search"
+    monedas: "/currencies"
+    busqueda: "/sites/{site_id}/search"
+    items: "/items"
+    catalogo_busqueda: "/products/search"          # hipótesis: sin verificar
+    catalogo_items: "/products/{product_id}/items"  # hipótesis: sin verificar
+
+moneda:
+  origen: "ARS"
+  destino: "USD"
 
 extraccion:
   tamano_pagina: 50
   tamano_lote_detalle: 20
   max_registros_por_corrida: 1000
+
+atipicos:
+  factor_iqr: 1.5
 
 reintentos:
   maximo: 5

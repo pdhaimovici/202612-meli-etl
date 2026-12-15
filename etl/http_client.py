@@ -3,39 +3,53 @@ import time
 
 import requests
 
-URL_BASE = "https://api.mercadolibre.com"
 CODIGOS_REINTENTABLES = {429, 500, 502, 503, 504}
-
 ULTIMOS_CODIGOS = {}
 
 
-def get(ruta, token=None, parametros=None, maximo=5, espera_base=1, espera_maxima=30):
-    cabeceras = {}
-    if token:
-        cabeceras["Authorization"] = f"Bearer {token}"
+def _espera(intento, espera_base, espera_maxima, retry_after=None):
+    if retry_after is not None:
+        try:
+            return min(float(retry_after), espera_maxima)
+        except ValueError:
+            pass
+    exponencial = min(espera_base * (2 ** intento), espera_maxima)
+    return exponencial * random.uniform(0.5, 1.0)
 
-    for intento in range(1, maximo + 1):
-        respuesta = requests.get(
-            URL_BASE + ruta,
-            headers=cabeceras,
-            params=parametros,
-            timeout=30,
+
+def get(config, ruta, token=None, parametros=None):
+    url = config["api"]["base_url"] + ruta
+    timeout = config["api"]["timeout_segundos"]
+    maximo = config["reintentos"]["maximo"]
+    espera_base = config["reintentos"]["espera_base_segundos"]
+    espera_maxima = config["reintentos"]["espera_maxima_segundos"]
+    encabezados = {"Authorization": f"Bearer {token}"} if token else {}
+
+    for intento in range(maximo + 1):
+        try:
+            respuesta = requests.get(
+                url, headers=encabezados, params=parametros, timeout=timeout
+            )
+        except (requests.Timeout, requests.ConnectionError):
+            if intento == maximo:
+                raise
+            time.sleep(_espera(intento, espera_base, espera_maxima))
+            continue
+
+        if respuesta.status_code not in CODIGOS_REINTENTABLES or intento == maximo:
+            return respuesta
+
+        time.sleep(
+            _espera(
+                intento,
+                espera_base,
+                espera_maxima,
+                respuesta.headers.get("Retry-After"),
+            )
         )
-        if respuesta.status_code not in CODIGOS_REINTENTABLES:
-            return respuesta
-        if intento == maximo:
-            return respuesta
-
-        espera = respuesta.headers.get("Retry-After")
-        if espera is not None and espera.isdigit():
-            segundos = min(int(espera), espera_maxima)
-        else:
-            segundos = min(espera_base * 2 ** (intento - 1), espera_maxima)
-            segundos += random.uniform(0, 1)
-        time.sleep(segundos)
 
 
-def get_registrado(ruta, **kwargs):
-    respuesta = get(ruta, **kwargs)
-    ULTIMOS_CODIGOS[ruta.split("?")[0]] = respuesta.status_code
+def get_registrado(config, ruta, **kwargs):
+    respuesta = get(config, ruta, **kwargs)
+    ULTIMOS_CODIGOS[ruta] = respuesta.status_code
     return respuesta
