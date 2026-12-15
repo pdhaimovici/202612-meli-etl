@@ -1,5 +1,5 @@
 proyecto:
-  gcp_project_id: "202612-meli-etl"
+  gcp_project_id: "meli-etl-517802"
   dataset: "meli"
 
 mercadolibre:
