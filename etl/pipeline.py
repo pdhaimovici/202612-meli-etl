@@ -14,7 +14,6 @@ from etl.transform import (
 )
 
 COTIZACION_SIMULADA = 0.0007
-MODELO_OBJETIVO = "Samsung Galaxy A17"
 CODIGO_ERROR_GENERICO = "ETL-900"
 FORMATO_FECHA = "%Y-%m-%dT%H:%M:%S"
 
@@ -24,7 +23,8 @@ def _ahora():
 
 
 def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio,
-                      estado, extraidos, cargados, codigo_error=None):
+                      estado, modelo_objetivo, extraidos, cargados,
+                      codigo_error=None):
     fin = _ahora()
     fila = {
         "job_run": job_run,
@@ -33,7 +33,7 @@ def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio,
         "duracion_segundos": int((fin - inicio).total_seconds()),
         "estado": estado,
         "fuente": DATA_SOURCE,
-        "modelo_objetivo": MODELO_OBJETIVO,
+        "modelo_objetivo": modelo_objetivo,
         "extraidos": extraidos,
         "descartados": 0,
         "cargados": cargados,
@@ -48,6 +48,7 @@ def correr(cargar=True):
     proyecto = config["proyecto"]["gcp_project_id"]
     dataset = config["proyecto"]["dataset"]
     tablas = config["tablas"]
+    modelo_objetivo = config["mercadolibre"]["modelo_objetivo"]
 
     job_run = nuevo_job_run()
     inicio = _ahora()
@@ -81,14 +82,14 @@ def correr(cargar=True):
             estado = "EMPTY" if extraidos == 0 else "SUCCESS"
             registrar_corrida(
                 cliente, proyecto, dataset, tablas["logs_executions"],
-                job_run, inicio, estado, extraidos, cargados,
+                job_run, inicio, estado, modelo_objetivo, extraidos, cargados,
             )
     except Exception as error:
         if cargar and cliente is not None:
             try:
                 registrar_corrida(
                     cliente, proyecto, dataset, tablas["logs_executions"],
-                    job_run, inicio, "FAILED", extraidos, cargados,
+                    job_run, inicio, "FAILED", modelo_objetivo, extraidos, cargados,
                     codigo_error=getattr(error, "codigo", CODIGO_ERROR_GENERICO),
                 )
             except Exception:

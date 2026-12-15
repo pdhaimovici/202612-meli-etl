@@ -5,8 +5,9 @@ proyecto:
 mercadolibre:
   site_id: "MLA"
   categoria: "MLA1055"
-  busqueda: "samsung galaxy s24"
+  busqueda: "samsung galaxy A17"
   condicion_nueva_id: "2230284"
+  modelo_objetivo: "Samsung Galaxy A17"
 
 extraccion:
   tamano_pagina: 50
@@ -19,7 +20,5 @@ reintentos:
   espera_maxima_segundos: 30
 
 tablas:
-  publicaciones: "publicaciones"
-  vendedores: "vendedores"
-  cotizaciones: "cotizaciones"
-  control_corridas: "control_corridas"
+  listings: "listings"
+  logs_executions: "logs_executions"
