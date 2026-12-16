@@ -5,7 +5,9 @@ from datetime import datetime, timezone
 from google.cloud import bigquery
 
 from etl.config import cargar_secretos, cargar_yaml, validar
-from etl.extract import ErrorExtraccion, obtener_cotizacion, obtener_token
+from etl.extract import obtener_token
+from etl.extraer import extraer
+from etl.fuentes import FuenteArchivos, FuenteHTTP
 from etl.load import cargar_filas, serializar
 from etl.simulated import DATA_SOURCE, generar_publicaciones, generar_vendedores
 from etl.transform import (
@@ -19,7 +21,7 @@ from etl.transform import (
 COTIZACION_SIMULADA = 0.0007
 CODIGO_ERROR_GENERICO = "ETL-900"
 FORMATO_FECHA = "%Y-%m-%dT%H:%M:%S"
-FUENTES = {"simulada": DATA_SOURCE, "real": "API"}
+FUENTES = {"simulada": DATA_SOURCE, "contrato": DATA_SOURCE, "real": "API"}
 
 
 def _ahora():
@@ -47,8 +49,12 @@ def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio, estado
 
 
 def _extraer_simulado(config):
-    vendedores = generar_vendedores()
-    return generar_publicaciones(vendedores), COTIZACION_SIMULADA
+    crudas = generar_publicaciones(generar_vendedores())
+    return crudas, COTIZACION_SIMULADA, len(crudas), {}
+
+
+def _extraer_contrato(config):
+    return extraer(config, FuenteArchivos())
 
 
 def _extraer_real(config):
@@ -56,13 +62,14 @@ def _extraer_real(config):
     token = obtener_token(
         config, secretos["MELI_CLIENT_ID"], secretos["MELI_CLIENT_SECRET"]
     )
-    obtener_cotizacion(config, token)
-    raise ErrorExtraccion(
-        "EXT-900", "Fuente real: falta convertir los resultados al formato de listings"
-    )
+    return extraer(config, FuenteHTTP(config, token))
 
 
-EXTRACTORES = {"simulada": _extraer_simulado, "real": _extraer_real}
+EXTRACTORES = {
+    "simulada": _extraer_simulado,
+    "contrato": _extraer_contrato,
+    "real": _extraer_real,
+}
 
 
 def filtrar_nuevas(crudas, condicion_valor):
@@ -85,18 +92,21 @@ def correr(cargar=True, fuente="simulada"):
 
     job_run = nuevo_job_run()
     inicio = _ahora()
-    cliente = None
+    cliente = bigquery.Client(project=proyecto) if cargar else None
     extraidos = 0
     descartados = 0
     cargados = 0
+    transformados = 0
+    descartes = {}
 
     try:
-        crudas, cotizacion = EXTRACTORES[fuente](config)
-        extraidos = len(crudas)
+        crudas, cotizacion, extraidos, descartes = EXTRACTORES[fuente](config)
 
         crudas, duplicadas = deduplicar(crudas)
         crudas, no_nuevas = filtrar_nuevas(crudas, condicion_valor)
-        descartados = duplicadas + no_nuevas
+        descartes["duplicadas"] = descartes.get("duplicadas", 0) + duplicadas
+        descartes["no_nuevas_detalle"] = descartes.get("no_nuevas_detalle", 0) + no_nuevas
+        descartados = sum(descartes.values())
 
         precios_usd = [
             calcular_precio_usd(
@@ -110,9 +120,9 @@ def correr(cargar=True, fuente="simulada"):
             transformar_publicacion(c, cotizacion, job_run, rotulo_fuente, limites)
             for c in crudas
         ]
+        transformados = len(listings)
 
         if cargar:
-            cliente = bigquery.Client(project=proyecto)
             cargados = cargar_filas(
                 cliente, proyecto, dataset, tablas["listings"], serializar(listings)
             )
@@ -140,7 +150,9 @@ def correr(cargar=True, fuente="simulada"):
         "job_run": job_run,
         "extraidos": extraidos,
         "descartados": descartados,
+        "transformados": transformados,
         "cargados": cargados,
+        "descartes": descartes,
     }
 
 

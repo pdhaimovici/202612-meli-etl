@@ -32,6 +32,17 @@ def obtener_token(config, client_id, client_secret):
     return token
 
 
+def valor_cotizacion(datos):
+    valor = datos.get("rate") or datos.get("ratio")
+    try:
+        valor = float(valor)
+    except (TypeError, ValueError):
+        valor = 0
+    if valor <= 0:
+        raise ErrorExtraccion("EXT-102", "Cotización ausente o inválida")
+    return valor
+
+
 def obtener_cotizacion(config, token):
     ruta = config["api"]["endpoints"]["cotizacion"]
     respuesta = get_registrado(
@@ -45,15 +56,7 @@ def obtener_cotizacion(config, token):
     )
     if respuesta.status_code != 200:
         raise ErrorExtraccion("EXT-101", f"Cotización: HTTP {respuesta.status_code}")
-    datos = respuesta.json()
-    valor = datos.get("rate") or datos.get("ratio")
-    try:
-        valor = float(valor)
-    except (TypeError, ValueError):
-        valor = 0
-    if valor <= 0:
-        raise ErrorExtraccion("EXT-102", "Cotización ausente o inválida")
-    return valor
+    return valor_cotizacion(respuesta.json())
 
 
 def buscar_pagina(config, offset, token):
