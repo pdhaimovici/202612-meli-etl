@@ -1,4 +1,4 @@
--- Regla de lectura: se usa la última corrida SUCCESS de la API; si no hay ninguna, la última SUCCESS simulada.
+-- Regla de lectura: se usa la última ejecuciÃ³n SUCCESS de la API; si no hay ninguna, la última SUCCESS simulada.
 
 -- P1: vendedores con más de una publicación
 WITH ultima AS (

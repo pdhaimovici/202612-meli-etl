@@ -1,4 +1,4 @@
-"""Genera respuestas SINTETICAS con la forma documentada de la API de Mercado Libre.
+"""Genera respuestas SIMULADAS con la forma documentada de la API de Mercado Libre.
 
 Sirve para probar la extraccion completa (paginado de 50, detalle por lote, filtros,
 deduplicacion y errores) sin credenciales. Ningun dato describe el mercado real.
@@ -186,7 +186,7 @@ def main():
     escribir("currency_conversions_formato_anterior.json", {
         "currency_base": "ARS", "currency_quote": "USD", "ratio": TASA_ARS_USD})
 
-    lineas = ["# Casos incluidos en los datos sinteticos", "",
+    lineas = ["# Casos incluidos en los datos simulados", "",
               f"Total en la busqueda: {total} apariciones; publicaciones distintas: {len(publicaciones)}; "
               f"repetidas: {total - len(publicaciones)}.", "",
               "| Caso | Cantidad | Publicaciones |", "|---|---|---|"]

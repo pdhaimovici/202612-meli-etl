@@ -1,4 +1,4 @@
-# Casos incluidos en los datos sinteticos
+# Casos incluidos en los datos simulados
 
 Total en la busqueda: 137 apariciones; publicaciones distintas: 131; repetidas: 6.
 
