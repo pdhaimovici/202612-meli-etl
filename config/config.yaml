@@ -19,8 +19,8 @@ api:
     monedas: "/currencies"
     busqueda: "/sites/{site_id}/search"
     items: "/items"
-    catalogo_busqueda: "/products/search"          # hipótesis: sin verificar
-    catalogo_items: "/products/{product_id}/items"  # hipótesis: sin verificar
+    catalogo_busqueda: "/products/search"
+    catalogo_items: "/products/{product_id}/items"
 
 moneda:
   origen: "ARS"
