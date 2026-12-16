@@ -19,7 +19,7 @@ REPETIDAS = 6                  # apariciones extra, para probar la deduplicacion
 CATEGORIA = "MLA1055"
 CATEGORIA_ACCESORIOS = "MLASIM-ACC"   # ficticia
 
-# Referencia de precios del A17 en pesos (observada en seguidores de precios publicos, sep-dic 2026):
+# Referencia de precios del A17 en pesos (orientada por precios publicos de tiendas, dic 2026):
 # 128 GB ~ 255.000 a 430.000; 256 GB ~ 380.000 a 600.000. Rangos usados aqui: estimacion propia.
 RANGOS_PRECIO = {"128GB": (255_000, 430_000), "256GB": (380_000, 600_000)}
 
