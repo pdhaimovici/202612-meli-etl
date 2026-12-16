@@ -37,7 +37,7 @@ Estado al 16/12/2026. Cada premisa dice qué se asume, cómo se valida y qué se
 ## P-04. Modelo de datos: dos tablas
 
 - **Nivel:** Decisión.
-- `logs_executions`: una fila por ejecuciÃ³n (control operativo). `listings`: una fila por publicación y por ejecuciÃ³n (análisis). Se unen por `job_run`.
+- `logs_executions`: una fila por ejecución (control operativo). `listings`: una fila por publicación y por ejecución (análisis). Se unen por `job_run`.
 - No hay tabla de cotizaciones (la tasa va en cada fila) ni de vendedores.
 - **Motivo de no tener vendedores:** las transacciones totales de un vendedor incluyen accesorios y otros productos; no miden las ventas del modelo analizado. Se prefiere no mostrar un dato secundario sin saber qué mide.
 - **Costo asumido:** la pregunta 2 depende solo de `ventas_declaradas` por publicación. Si la API no la entrega, la respuesta es "no disponible".
@@ -68,7 +68,7 @@ Estado al 16/12/2026. Cada premisa dice qué se asume, cómo se valida y qué se
 ## P-08. Zona horaria del `job_run`
 
 - **Nivel:** Decisión: UTC.
-- La consigna pide un campo de fecha y hora con el mismo valor por ejecuciÃ³n y no menciona la zona. UTC es práctica general, no una exigencia.
+- La consigna pide un campo de fecha y hora con el mismo valor por ejecución y no menciona la zona. UTC es práctica general, no una exigencia.
 - `DATETIME` de BigQuery no guarda la zona; se declara en el README y se convierte a hora local al mostrar.
 
 ## P-09. Método de envío
@@ -78,11 +78,11 @@ Estado al 16/12/2026. Cada premisa dice qué se asume, cómo se valida y qué se
 - **Evidencia:** los nombres comerciales salen de la documentación oficial de Mercado Envíos y de los horarios de despacho (`fulfillment` = Full, `cross_docking` = Colecta, `xd_drop_off` = Places, `self_service` = Flex, `drop_off` = Drop off). La equivalencia no está probada con respuestas reales.
 - "Otro" agrupa las publicaciones con logística no especificada; "Sin dato", las que no traen bloque de envío.
 
-## P-10. Las consultas leen la ejecuciÃ³n de la API antes que la simulada
+## P-10. Las consultas leen la ejecución de la API antes que la simulada
 
 - **Nivel:** Decisión (resuelta).
-- Cada consulta usa la última ejecuciÃ³n exitosa de la API; si no existe ninguna, la última exitosa simulada. Una simulación posterior no puede pisar una ejecuciÃ³n real.
-- **Verificado** con las seis consultas sobre la ejecuciÃ³n de respuestas de prueba.
+- Cada consulta usa la última ejecución exitosa de la API; si no existe ninguna, la última exitosa simulada. Una simulación posterior no puede pisar una ejecución real.
+- **Verificado** con las seis consultas sobre la ejecución de respuestas de prueba.
 
 ## P-11. Una sola extracción para la API real y las respuestas de prueba
 
@@ -109,8 +109,8 @@ Estado al 16/12/2026. Cada premisa dice qué se asume, cómo se valida y qué se
 
 - **Nivel:** Decisión.
 - Motivos: sin identificador, duplicada, no nueva según la búsqueda, error en el detalle, no nueva según el detalle y otra categoría. La suma queda en `logs_executions.descartados`.
-- Un error dentro de un lote de detalle (por ejemplo, 404 o 403 de una publicación) no corta la ejecuciÃ³n: se descarta y se cuenta.
-- **Verificado** en la última ejecuciÃ³n de prueba: 137 leídas, 23 descartadas, 114 cargadas.
+- Un error dentro de un lote de detalle (por ejemplo, 404 o 403 de una publicación) no corta la ejecución: se descarta y se cuenta.
+- **Verificado** en la última ejecución de prueba: 137 leídas, 23 descartadas, 114 cargadas.
 
 ## P-15. Endpoint de detalle: `/items/bulk`
 
@@ -139,4 +139,4 @@ Estado al 16/12/2026. Cada premisa dice qué se asume, cómo se valida y qué se
 | `/sites/MLA/search` | 403 |
 | `/oauth/token` con credenciales falsas | 400 |
 
-- El código traduce estas respuestas a códigos de error propios (`AUT-101`, `EXT-101`, `EXT-201`) y registra la ejecuciÃ³n como `FAILED`.
+- El código traduce estas respuestas a códigos de error propios (`AUT-101`, `EXT-101`, `EXT-201`) y registra la ejecución como `FAILED`.
