@@ -2,10 +2,10 @@
  
 ETL en Python que extrae publicaciones nuevas del **Samsung Galaxy A17** (todas sus variantes) de Mercado Libre Argentina, las transforma y las carga en BigQuery para responder cinco preguntas de negocio con SQL.
  
-> **Observaciones Relevantes.** La aplicación de Mercado Libre Developers no fue aprobada a tiempo para esta entrega, por lo que no se obtuvieron un Client ID y un Client Secret operativos. Como resultado, **no se realizaron pruebas de campo contra la API en producción** y la lógica de extracción se valido sobre datos simulados.
+> **Observaciones Relevantes.** La aplicación de Mercado Libre Developers no fue aprobada a tiempo para esta entrega, por lo que no se obtuvieron un Client ID y un Client Secret operativos. Como resultado, **no se realizaron pruebas de campo contra la API en producción** y la lógica de extracción se validó sobre datos simulados.
 >
 > - El diseño del ETL (endpoints, parámetros, campos, modelo de datos y DDL) sigue la **documentación oficial de la API**.
-> - Todos los datos cargados y todos los resultados de este documento son **simulados**: los mismos se encuentran documentados (`fixtures/api`) y están rotulados como `SIMULATED` en la base. Su función es probar que el proceso y las consultas funcionan, no reflejan el mercado real.
+> - Los datos cargados y los resultados de este documento son **simulados**: los mismos se encuentran documentados (`fixtures/api`) y están rotulados como `SIMULATED` en la base. Su función es probar que el proceso y las consultas funcionan, no reflejan el mercado real.
 > - Lo único comprobado contra la API real son las respuestas sin credenciales del 15/12/2026 (sección 2).
 > - **Observación:** el modelo presentado podría requerir ajustes frente al uso de la API en producción en casos donde la documentación oficial de la API no refleje la estructura y comportamiento real de la API a la fecha de hoy. En ese caso la ejecución queda registrada como `FAILED` con su código de error, o el dato queda vacío, y algunos resultados podrían verse afectados.
  
@@ -415,6 +415,7 @@ Los métodos se responden con la **logística**. `envio_modo` (me2, me1, custom,
 - **Fuente Prioritaria** en cada fila y cada ejecución, y consultas que priorizan la ejecución real sobre la simulada.
 - **Criterio de extracción** `FuenteHTTP` y `FuenteArchivos` ofrecen las mismas operaciones; cuando haya credenciales, cambia la fuente y no la lógica.
 - **Catálogo no implementado.** La documentación oficial menciona al catálogo (`/products/search`) como otra forma de llegar a las publicaciones. La mapeamos como oportunidad de mejora: se encuentra fuera de los 4 endpoints solicitados. Queda contemplado en `config.yaml` sin uso.
+- **Eficiencia** El detalle se pide por lotes de hasta 20 publicaciones en vez de una llamada por publicación, la extracción respeta un tope de registros por ejecución y cada ejecución hace una sola carga a BigQuery.
  
 ### 6.2 Calidad de datos y trazabilidad
  
