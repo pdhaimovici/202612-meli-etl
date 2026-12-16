@@ -30,3 +30,20 @@ def test_atipicos():
     inferior, superior = calcular_limites_atipicos([100, 105, 110, 108, 102, 5000])
     assert marcar_atipico(5000, inferior, superior) is True
     assert marcar_atipico(105, inferior, superior) is False
+
+def test_garantia_normaliza_y_niega():
+    assert clasificar_garantia("SIN GARANTIA") == "no"
+    assert clasificar_garantia("Sin garantia") == "no"
+    assert clasificar_garantia("No tiene garantía") == "no"
+    assert clasificar_garantia("Garantia de fabrica") == "si"
+    assert clasificar_garantia("12 meses") == "desconocido"
+    assert clasificar_garantia("   ") == "desconocido"
+
+
+def test_deduplicar():
+    from etl.transform import deduplicar
+    unicas, descartadas = deduplicar(
+        [{"item_id": "A"}, {"item_id": "A"}, {"item_id": None}, {"item_id": "B"}]
+    )
+    assert [u["item_id"] for u in unicas] == ["A", "B"]
+    assert descartadas == 2
