@@ -2,7 +2,7 @@
  
 ETL en Python que extrae publicaciones nuevas del **Samsung Galaxy A17** (todas sus variantes) de Mercado Libre Argentina, las transforma y las carga en BigQuery para responder cinco preguntas de negocio con SQL.
  
-> **Alcance y descargo.** La aplicación de Mercado Libre Developers no fue aprobada a tiempo para esta entrega, por lo que no se obtuvieron un Client ID y un Client Secret operativos. Como resultado, **no se realizaron pruebas de campo contra la API en producción** y la lógica de extracción se valido sobre datos simulados.
+> **Observaciones Relevantes.** La aplicación de Mercado Libre Developers no fue aprobada a tiempo para esta entrega, por lo que no se obtuvieron un Client ID y un Client Secret operativos. Como resultado, **no se realizaron pruebas de campo contra la API en producción** y la lógica de extracción se valido sobre datos simulados.
 >
 > - El diseño del ETL (endpoints, parámetros, campos, modelo de datos y DDL) sigue la **documentación oficial de la API**.
 > - Todos los datos cargados y todos los resultados de este documento son **simulados**: los mismos se encuentran documentados (`fixtures/api`) y están rotulados como `SIMULATED` en la base. Su función es probar que el proceso y las consultas funcionan, no reflejan el mercado real.
