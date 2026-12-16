@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ARS",
+    "symbol": "$",
+    "description": "Peso argentino",
+    "decimal_places": 2
+  },
+  {
+    "id": "USD",
+    "symbol": "US$",
+    "description": "Dólar",
+    "decimal_places": 2
+  },
+  {
+    "id": "BRL",
+    "symbol": "R$",
+    "description": "Real",
+    "decimal_places": 2
+  }
+]

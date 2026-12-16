@@ -1,0 +1,6292 @@
+[
+  {
+    "id": "MLASIM0001",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0001",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "seller_id": 1013,
+      "category_id": "MLA1055",
+      "price": 283000,
+      "base_price": 283000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 531
+    }
+  },
+  {
+    "id": "MLASIM0002",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0002",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "seller_id": 1015,
+      "category_id": "MLA1055",
+      "price": 410000,
+      "base_price": 410000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "used",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230581",
+          "value_name": "Usado"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 90
+    }
+  },
+  {
+    "id": "MLASIM0003",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0003",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1019,
+      "category_id": "MLA1055",
+      "price": 415000,
+      "base_price": 415000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 215
+    }
+  },
+  {
+    "id": "MLASIM0004",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0004",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1022,
+      "category_id": "MLA1055",
+      "price": 384000,
+      "base_price": 384000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 41
+    }
+  },
+  {
+    "id": "MLASIM0005",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0005",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "seller_id": 1001,
+      "category_id": "MLA1055",
+      "price": 340000,
+      "base_price": 340000,
+      "original_price": 425000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 440
+    }
+  },
+  {
+    "id": "MLASIM0006",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0006",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1013,
+      "category_id": "MLA1055",
+      "price": 387000,
+      "base_price": 387000,
+      "original_price": 483750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 109
+    }
+  },
+  {
+    "id": "MLASIM0007",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0007",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1010,
+      "category_id": "MLA1055",
+      "price": 259000,
+      "base_price": 259000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 353
+    }
+  },
+  {
+    "id": "MLASIM0008",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0008",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 262,
+      "base_price": 262,
+      "original_price": null,
+      "currency_id": "USD",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "custom",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0009",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0009",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Negro",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 370000,
+      "base_price": 370000,
+      "original_price": 462500,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 621
+    }
+  },
+  {
+    "id": "MLASIM0010",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0010",
+      "title": "Funda Protectora Samsung Galaxy A17",
+      "seller_id": 1002,
+      "category_id": "MLASIM-ACC",
+      "price": 19800,
+      "base_price": 19800,
+      "original_price": 24750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0011",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0011",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "seller_id": 1018,
+      "category_id": "MLA1055",
+      "price": 430000,
+      "base_price": 430000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "not_specified",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 98
+    }
+  },
+  {
+    "id": "MLASIM0012",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0012",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1006,
+      "category_id": "MLA1055",
+      "price": 255000,
+      "base_price": 255000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "custom",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 196
+    }
+  },
+  {
+    "id": "MLASIM0013",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0013",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1025,
+      "category_id": "MLA1055",
+      "price": 307000,
+      "base_price": 307000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 131
+    }
+  },
+  {
+    "id": "MLASIM0014",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0014",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 269000,
+      "base_price": 269000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 426
+    }
+  },
+  {
+    "id": "MLASIM0015",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0015",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1010,
+      "category_id": "MLA1055",
+      "price": 370000,
+      "base_price": 370000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 75
+    }
+  },
+  {
+    "id": "MLASIM0016",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0016",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Gris",
+      "seller_id": 1022,
+      "category_id": "MLA1055",
+      "price": 584000,
+      "base_price": 584000,
+      "original_price": 730000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 35
+    }
+  },
+  {
+    "id": "MLASIM0017",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0017",
+      "title": "Funda Protectora Samsung Galaxy A17",
+      "seller_id": 1009,
+      "category_id": "MLASIM-ACC",
+      "price": 17600,
+      "base_price": 17600,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0018",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0018",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1020,
+      "category_id": "MLA1055",
+      "price": 301000,
+      "base_price": 301000,
+      "original_price": 376250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 189
+    }
+  },
+  {
+    "id": "MLASIM0019",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0019",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Gris",
+      "seller_id": 1018,
+      "category_id": "MLA1055",
+      "price": 579000,
+      "base_price": 579000,
+      "original_price": 723750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": null,
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 60
+    }
+  },
+  {
+    "id": "MLASIM0020",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0020",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1013,
+      "category_id": "MLA1055",
+      "price": 332000,
+      "base_price": 332000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 269
+    }
+  },
+  {
+    "id": "MLASIM0021",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0021",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1006,
+      "category_id": "MLA1055",
+      "price": 389000,
+      "base_price": 389000,
+      "original_price": 486250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "not_specified",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 43
+    }
+  },
+  {
+    "id": "MLASIM0022",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0022",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1025,
+      "category_id": "MLA1055",
+      "price": 406000,
+      "base_price": 406000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "used",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230581",
+          "value_name": "Usado"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 387
+    }
+  },
+  {
+    "id": "MLASIM0023",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0023",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1013,
+      "category_id": "MLA1055",
+      "price": 283000,
+      "base_price": 283000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 254
+    }
+  },
+  {
+    "id": "MLASIM0024",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0024",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1003,
+      "category_id": "MLA1055",
+      "price": 259000,
+      "base_price": 259000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 106
+    }
+  },
+  {
+    "id": "MLASIM0025",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0025",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1004,
+      "category_id": "MLA1055",
+      "price": 408000,
+      "base_price": 408000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 85
+    }
+  },
+  {
+    "id": "MLASIM0026",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0026",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Celeste",
+      "seller_id": 1001,
+      "category_id": "MLA1055",
+      "price": 597000,
+      "base_price": 597000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "not_specified",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 389
+    }
+  },
+  {
+    "id": "MLASIM0027",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0027",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 1864,
+      "base_price": 1864,
+      "original_price": 2330,
+      "currency_id": "BRL",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 164
+    }
+  },
+  {
+    "id": "MLASIM0028",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0028",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1023,
+      "category_id": "MLA1055",
+      "price": 329000,
+      "base_price": 329000,
+      "original_price": 411250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 269
+    }
+  },
+  {
+    "id": "MLASIM0029",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0029",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 513000,
+      "base_price": 513000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0030",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0030",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1012,
+      "category_id": "MLA1055",
+      "price": 345000,
+      "base_price": 345000,
+      "original_price": 431250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 38
+    }
+  },
+  {
+    "id": "MLASIM0031",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0031",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Negro",
+      "seller_id": null,
+      "category_id": "MLA1055",
+      "price": 427000,
+      "base_price": 427000,
+      "original_price": 533750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 149
+    }
+  },
+  {
+    "id": "MLASIM0032",
+    "status_code": 404,
+    "body": {
+      "message": "Item not found",
+      "error": "not_found",
+      "status": 404,
+      "cause": []
+    }
+  },
+  {
+    "id": "MLASIM0033",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0033",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1008,
+      "category_id": "MLA1055",
+      "price": 1350000,
+      "base_price": 1350000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0034",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0034",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1008,
+      "category_id": "MLA1055",
+      "price": 544000,
+      "base_price": 544000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0035",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0035",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1004,
+      "category_id": "MLA1055",
+      "price": 397000,
+      "base_price": 397000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 39
+    }
+  },
+  {
+    "id": "MLASIM0036",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0036",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1009,
+      "category_id": "MLA1055",
+      "price": 326000,
+      "base_price": 326000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 220
+    }
+  },
+  {
+    "id": "MLASIM0037",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0037",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 381000,
+      "base_price": 381000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 198
+    }
+  },
+  {
+    "id": "MLASIM0038",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0038",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1008,
+      "category_id": "MLA1055",
+      "price": 440000,
+      "base_price": 440000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0039",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0039",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1012,
+      "category_id": "MLA1055",
+      "price": 359000,
+      "base_price": 359000,
+      "original_price": 448750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 45
+    }
+  },
+  {
+    "id": "MLASIM0040",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0040",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Gris",
+      "seller_id": 1006,
+      "category_id": "MLA1055",
+      "price": 547000,
+      "base_price": 547000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "used",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "46759135",
+          "value_name": "Caja abierta"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0041",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0041",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1016,
+      "category_id": "MLA1055",
+      "price": 523000,
+      "base_price": 523000,
+      "original_price": 653750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 3
+    }
+  },
+  {
+    "id": "MLASIM0042",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0042",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "seller_id": 1023,
+      "category_id": "MLA1055",
+      "price": 405000,
+      "base_price": 405000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 140
+    }
+  },
+  {
+    "id": "MLASIM0043",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0043",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1000,
+      "category_id": "MLA1055",
+      "price": 274000,
+      "base_price": 274000,
+      "original_price": 342500,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 188
+    }
+  },
+  {
+    "id": "MLASIM0044",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0044",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "seller_id": 1018,
+      "category_id": "MLA1055",
+      "price": 390000,
+      "base_price": 390000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 83
+    }
+  },
+  {
+    "id": "MLASIM0045",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0045",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1001,
+      "category_id": "MLA1055",
+      "price": 399000,
+      "base_price": 399000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "custom",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 198
+    }
+  },
+  {
+    "id": "MLASIM0046",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0046",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Gris",
+      "seller_id": 1014,
+      "category_id": "MLA1055",
+      "price": 476000,
+      "base_price": 476000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 89
+    }
+  },
+  {
+    "id": "MLASIM0047",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0047",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 489000,
+      "base_price": 489000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 318
+    }
+  },
+  {
+    "id": "MLASIM0048",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0048",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1001,
+      "category_id": "MLA1055",
+      "price": null,
+      "base_price": null,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 155
+    }
+  },
+  {
+    "id": "MLASIM0049",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0049",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1003,
+      "category_id": "MLA1055",
+      "price": 400000,
+      "base_price": 400000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 113
+    }
+  },
+  {
+    "id": "MLASIM0050",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0050",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Celeste",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 480000,
+      "base_price": 480000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "used",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230581",
+          "value_name": "Usado"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 115
+    }
+  },
+  {
+    "id": "MLASIM0051",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0051",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Negro",
+      "seller_id": 1004,
+      "category_id": "MLA1055",
+      "price": 384000,
+      "base_price": 384000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0052",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0052",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1000,
+      "category_id": "MLA1055",
+      "price": 286000,
+      "base_price": 286000,
+      "original_price": 357500,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 179
+    }
+  },
+  {
+    "id": "MLASIM0053",
+    "status_code": 403,
+    "body": {
+      "message": "forbidden",
+      "error": "forbidden",
+      "status": 403,
+      "cause": []
+    }
+  },
+  {
+    "id": "MLASIM0054",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0054",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1011,
+      "category_id": "MLA1055",
+      "price": 396000,
+      "base_price": 396000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 42
+    }
+  },
+  {
+    "id": "MLASIM0055",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0055",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1021,
+      "category_id": "MLA1055",
+      "price": 322000,
+      "base_price": 322000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 145
+    }
+  },
+  {
+    "id": "MLASIM0056",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0056",
+      "title": "Cargador Rápido Samsung Galaxy A17",
+      "seller_id": 1003,
+      "category_id": "MLASIM-ACC",
+      "price": 9800,
+      "base_price": 9800,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 175
+    }
+  },
+  {
+    "id": "MLASIM0057",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0057",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1013,
+      "category_id": "MLA1055",
+      "price": 379000,
+      "base_price": 379000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0058",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0058",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1012,
+      "category_id": "MLA1055",
+      "price": 500000,
+      "base_price": 500000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "not_specified",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 55
+    }
+  },
+  {
+    "id": "MLASIM0059",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0059",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 483000,
+      "base_price": 483000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 136
+    }
+  },
+  {
+    "id": "MLASIM0060",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0060",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1024,
+      "category_id": "MLA1055",
+      "price": 400000,
+      "base_price": 400000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0061",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0061",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1012,
+      "category_id": "MLA1055",
+      "price": 337000,
+      "base_price": 337000,
+      "original_price": 421250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me1",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 101
+    }
+  },
+  {
+    "id": "MLASIM0062",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0062",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Gris",
+      "seller_id": 1001,
+      "category_id": "MLA1055",
+      "price": 451000,
+      "base_price": 451000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 435
+    }
+  },
+  {
+    "id": "MLASIM0063",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0063",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 449000,
+      "base_price": 449000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me1",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 117
+    }
+  },
+  {
+    "id": "MLASIM0064",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0064",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "seller_id": 1011,
+      "category_id": "MLA1055",
+      "price": 546000,
+      "base_price": 546000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0065",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0065",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1011,
+      "category_id": "MLA1055",
+      "price": 425000,
+      "base_price": 425000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 14
+    }
+  },
+  {
+    "id": "MLASIM0066",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0066",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 522000,
+      "base_price": 522000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me1",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 98
+    }
+  },
+  {
+    "id": "MLASIM0067",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0067",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1011,
+      "category_id": "MLA1055",
+      "price": 288000,
+      "base_price": 288000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 234
+    }
+  },
+  {
+    "id": "MLASIM0068",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0068",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1018,
+      "category_id": "MLA1055",
+      "price": 382000,
+      "base_price": 382000,
+      "original_price": 477500,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 99
+    }
+  },
+  {
+    "id": "MLASIM0069",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0069",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Gris",
+      "seller_id": 1026,
+      "category_id": "MLA1055",
+      "price": 571000,
+      "base_price": 571000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 204
+    }
+  },
+  {
+    "id": "MLASIM0070",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0070",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Celeste",
+      "seller_id": 1012,
+      "category_id": "MLA1055",
+      "price": 554000,
+      "base_price": 554000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 133
+    }
+  },
+  {
+    "id": "MLASIM0071",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0071",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1000,
+      "category_id": "MLA1055",
+      "price": 414000,
+      "base_price": 414000,
+      "original_price": 517500,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 228
+    }
+  },
+  {
+    "id": "MLASIM0072",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0072",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1019,
+      "category_id": "MLA1055",
+      "price": 404000,
+      "base_price": 404000,
+      "original_price": 505000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0073",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0073",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "seller_id": 1004,
+      "category_id": "MLA1055",
+      "price": 375000,
+      "base_price": 375000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0074",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0074",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1021,
+      "category_id": "MLA1055",
+      "price": 533000,
+      "base_price": 533000,
+      "original_price": 666250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 84
+    }
+  },
+  {
+    "id": "MLASIM0075",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0075",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1011,
+      "category_id": "MLA1055",
+      "price": 286000,
+      "base_price": 286000,
+      "original_price": 357500,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0076",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0076",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Gris",
+      "seller_id": 1000,
+      "category_id": "MLA1055",
+      "price": 436000,
+      "base_price": 436000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 435
+    }
+  },
+  {
+    "id": "MLASIM0077",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0077",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Celeste",
+      "seller_id": 1018,
+      "category_id": "MLA1055",
+      "price": 435000,
+      "base_price": 435000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 72
+    }
+  },
+  {
+    "id": "MLASIM0078",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0078",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1012,
+      "category_id": "MLA1055",
+      "price": 595000,
+      "base_price": 595000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0079",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0079",
+      "title": "Funda Protectora Samsung Galaxy A17",
+      "seller_id": 1011,
+      "category_id": "MLASIM-ACC",
+      "price": 22000,
+      "base_price": 22000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 273
+    }
+  },
+  {
+    "id": "MLASIM0080",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0080",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1006,
+      "category_id": "MLA1055",
+      "price": 387000,
+      "base_price": 387000,
+      "original_price": 483750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0081",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0081",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "seller_id": null,
+      "category_id": "MLA1055",
+      "price": 490000,
+      "base_price": 490000,
+      "original_price": 612500,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0082",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0082",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 424000,
+      "base_price": 424000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "used",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230582",
+          "value_name": "Reacondicionado"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me1",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0083",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0083",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1009,
+      "category_id": "MLA1055",
+      "price": 257000,
+      "base_price": 257000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 259
+    }
+  },
+  {
+    "id": "MLASIM0084",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0084",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1020,
+      "category_id": "MLA1055",
+      "price": 259000,
+      "base_price": 259000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 151
+    }
+  },
+  {
+    "id": "MLASIM0085",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0085",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1023,
+      "category_id": "MLA1055",
+      "price": 411000,
+      "base_price": 411000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 115
+    }
+  },
+  {
+    "id": "MLASIM0086",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0086",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Celeste",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 543000,
+      "base_price": 543000,
+      "original_price": 678750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 419
+    }
+  },
+  {
+    "id": "MLASIM0087",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0087",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1003,
+      "category_id": "MLA1055",
+      "price": 333000,
+      "base_price": 333000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 571
+    }
+  },
+  {
+    "id": "MLASIM0088",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0088",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1023,
+      "category_id": "MLA1055",
+      "price": 593000,
+      "base_price": 593000,
+      "original_price": 741250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 136
+    }
+  },
+  {
+    "id": "MLASIM0089",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0089",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "seller_id": 1003,
+      "category_id": "MLA1055",
+      "price": 393000,
+      "base_price": 393000,
+      "original_price": 491250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0090",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0090",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 405000,
+      "base_price": 405000,
+      "original_price": 506250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 301
+    }
+  },
+  {
+    "id": "MLASIM0091",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0091",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 312000,
+      "base_price": 312000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "used",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230581",
+          "value_name": "Usado"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0092",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0092",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1023,
+      "category_id": "MLA1055",
+      "price": 343000,
+      "base_price": 343000,
+      "original_price": 428750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 498
+    }
+  },
+  {
+    "id": "MLASIM0093",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0093",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Gris",
+      "seller_id": 1008,
+      "category_id": "MLA1055",
+      "price": 531000,
+      "base_price": 531000,
+      "original_price": 663750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "not_specified",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "not_specified",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 10
+    }
+  },
+  {
+    "id": "MLASIM0094",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0094",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Celeste",
+      "seller_id": 1007,
+      "category_id": "MLA1055",
+      "price": 497000,
+      "base_price": 497000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": null,
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0095",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0095",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1007,
+      "category_id": "MLA1055",
+      "price": 575000,
+      "base_price": 575000,
+      "original_price": 718750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 56
+    }
+  },
+  {
+    "id": "MLASIM0096",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0096",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1001,
+      "category_id": "MLA1055",
+      "price": 400000,
+      "base_price": 400000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0097",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0097",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1012,
+      "category_id": "MLA1055",
+      "price": 317000,
+      "base_price": 317000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "used",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230581",
+          "value_name": "Usado"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0098",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0098",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 344000,
+      "base_price": 344000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0099",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0099",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1025,
+      "category_id": "MLA1055",
+      "price": 403000,
+      "base_price": 403000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": null,
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 160
+    }
+  },
+  {
+    "id": "MLASIM0100",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0100",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 378000,
+      "base_price": 378000,
+      "original_price": 472500,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 76
+    }
+  },
+  {
+    "id": "MLASIM0101",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0101",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "seller_id": 1006,
+      "category_id": "MLA1055",
+      "price": 348000,
+      "base_price": 348000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "used",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230581",
+          "value_name": "Usado"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0102",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0102",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Negro",
+      "seller_id": 1011,
+      "category_id": "MLA1055",
+      "price": 283000,
+      "base_price": 283000,
+      "original_price": 353750,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 87
+    }
+  },
+  {
+    "id": "MLASIM0103",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0103",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1013,
+      "category_id": "MLA1055",
+      "price": 404000,
+      "base_price": 404000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 75
+    }
+  },
+  {
+    "id": "MLASIM0104",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0104",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1015,
+      "category_id": "MLA1055",
+      "price": 420000,
+      "base_price": 420000,
+      "original_price": 525000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 206
+    }
+  },
+  {
+    "id": "MLASIM0105",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0105",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1012,
+      "category_id": "MLA1055",
+      "price": 0,
+      "base_price": 0,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 92
+    }
+  },
+  {
+    "id": "MLASIM0106",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0106",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "seller_id": 1006,
+      "category_id": "MLA1055",
+      "price": 474000,
+      "base_price": 474000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 58
+    }
+  },
+  {
+    "id": "MLASIM0107",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0107",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1001,
+      "category_id": "MLA1055",
+      "price": 476000,
+      "base_price": 476000,
+      "original_price": 595000,
+      "currency_id": "ARS",
+      "condition": "used",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230581",
+          "value_name": "Usado"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 55
+    }
+  },
+  {
+    "id": "MLASIM0108",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0108",
+      "title": "Funda Protectora Samsung Galaxy A17",
+      "seller_id": 1003,
+      "category_id": "MLASIM-ACC",
+      "price": 19700,
+      "base_price": 19700,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0109",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0109",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Negro",
+      "seller_id": 1003,
+      "category_id": "MLA1055",
+      "price": 281000,
+      "base_price": 281000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 222
+    }
+  },
+  {
+    "id": "MLASIM0110",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0110",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Celeste",
+      "seller_id": 1007,
+      "category_id": "MLA1055",
+      "price": 450000,
+      "base_price": 450000,
+      "original_price": 562500,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 65
+    }
+  },
+  {
+    "id": "MLASIM0111",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0111",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1017,
+      "category_id": "MLA1055",
+      "price": 393000,
+      "base_price": 393000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 106
+    }
+  },
+  {
+    "id": "MLASIM0112",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0112",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 523000,
+      "base_price": 523000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230279",
+          "value_name": "Garantía de fábrica"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "12 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 249
+    }
+  },
+  {
+    "id": "MLASIM0113",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0113",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Negro",
+      "seller_id": 1007,
+      "category_id": "MLA1055",
+      "price": 298000,
+      "base_price": 298000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 375
+    }
+  },
+  {
+    "id": "MLASIM0114",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0114",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1001,
+      "category_id": "MLA1055",
+      "price": 368000,
+      "base_price": 368000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Garantía de fábrica: 12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 286
+    }
+  },
+  {
+    "id": "MLASIM0115",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0115",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 508000,
+      "base_price": 508000,
+      "original_price": 635000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 185
+    }
+  },
+  {
+    "id": "MLASIM0116",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0116",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1017,
+      "category_id": "MLA1055",
+      "price": 527000,
+      "base_price": 527000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 82
+    }
+  },
+  {
+    "id": "MLASIM0117",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0117",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1005,
+      "category_id": "MLA1055",
+      "price": 589000,
+      "base_price": 589000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 52
+    }
+  },
+  {
+    "id": "MLASIM0118",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0118",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "seller_id": 1006,
+      "category_id": "MLA1055",
+      "price": 409000,
+      "base_price": 409000,
+      "original_price": 511250,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0119",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0119",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1015,
+      "category_id": "MLA1055",
+      "price": 362000,
+      "base_price": 362000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "SIN GARANTIA",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 248
+    }
+  },
+  {
+    "id": "MLASIM0120",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0120",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "seller_id": 1026,
+      "category_id": "MLA1055",
+      "price": 588000,
+      "base_price": 588000,
+      "original_price": 735000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 81
+    }
+  },
+  {
+    "id": "MLASIM0121",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0121",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "seller_id": 1008,
+      "category_id": "MLA1055",
+      "price": 264000,
+      "base_price": 264000,
+      "original_price": 330000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [
+        {
+          "id": "WARRANTY_TYPE",
+          "value_id": "2230280",
+          "value_name": "Garantía del vendedor"
+        },
+        {
+          "id": "WARRANTY_TIME",
+          "value_name": "6 meses"
+        }
+      ],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 216
+    }
+  },
+  {
+    "id": "MLASIM0122",
+    "status_code": 404,
+    "body": {
+      "message": "Item not found",
+      "error": "not_found",
+      "status": 404,
+      "cause": []
+    }
+  },
+  {
+    "id": "MLASIM0123",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0123",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "seller_id": 1001,
+      "category_id": "MLA1055",
+      "price": 283,
+      "base_price": 283,
+      "original_price": null,
+      "currency_id": "USD",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 50
+    }
+  },
+  {
+    "id": "MLASIM0124",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0124",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1021,
+      "category_id": "MLA1055",
+      "price": 515000,
+      "base_price": 515000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "Sin garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 194
+    }
+  },
+  {
+    "id": "MLASIM0125",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0125",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1000,
+      "category_id": "MLA1055",
+      "price": 446000,
+      "base_price": 446000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 271
+    }
+  },
+  {
+    "id": "MLASIM0126",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0126",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "seller_id": 1007,
+      "category_id": "MLA1055",
+      "price": 280000,
+      "base_price": 280000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 165
+    }
+  },
+  {
+    "id": "MLASIM0127",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0127",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "seller_id": 1016,
+      "category_id": "MLA1055",
+      "price": 350000,
+      "base_price": 350000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "xd_drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 73
+    }
+  },
+  {
+    "id": "MLASIM0128",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0128",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "seller_id": 1014,
+      "category_id": "MLA1055",
+      "price": 456000,
+      "base_price": 456000,
+      "original_price": 570000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "self_service",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 65
+    }
+  },
+  {
+    "id": "MLASIM0129",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0129",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "seller_id": 1002,
+      "category_id": "MLA1055",
+      "price": 485000,
+      "base_price": 485000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "12 meses",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": false,
+        "logistic_type": "fulfillment",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 33
+    }
+  },
+  {
+    "id": "MLASIM0130",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0130",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "seller_id": 1004,
+      "category_id": "MLA1055",
+      "price": 1420000,
+      "base_price": 1420000,
+      "original_price": 1775000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": "No tiene garantía",
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "drop_off",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false
+    }
+  },
+  {
+    "id": "MLASIM0131",
+    "status_code": 200,
+    "body": {
+      "id": "MLASIM0131",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "seller_id": 1007,
+      "category_id": "MLA1055",
+      "price": 556000,
+      "base_price": 556000,
+      "original_price": null,
+      "currency_id": "ARS",
+      "condition": "new",
+      "attributes": [
+        {
+          "id": "BRAND",
+          "value_id": "206",
+          "value_name": "Samsung"
+        },
+        {
+          "id": "MODEL",
+          "value_name": "A17"
+        },
+        {
+          "id": "ITEM_CONDITION",
+          "value_id": "2230284",
+          "value_name": "Nuevo"
+        }
+      ],
+      "sale_terms": [],
+      "warranty": null,
+      "shipping": {
+        "mode": "me2",
+        "methods": [],
+        "tags": [],
+        "dimensions": null,
+        "local_pick_up": false,
+        "free_shipping": true,
+        "logistic_type": "cross_docking",
+        "store_pick_up": false
+      },
+      "listing_type_id": "gold_pro",
+      "catalog_product_id": null,
+      "catalog_listing": false,
+      "sold_quantity": 31
+    }
+  }
+]

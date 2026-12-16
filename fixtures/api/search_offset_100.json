@@ -1,0 +1,419 @@
+{
+  "site_id": "MLA",
+  "query": "samsung galaxy a17",
+  "paging": {
+    "total": 137,
+    "primary_results": 137,
+    "offset": 100,
+    "limit": 50
+  },
+  "results": [
+    {
+      "id": "MLASIM0098",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "price": 344000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1002
+      }
+    },
+    {
+      "id": "MLASIM0099",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "price": 403000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1025
+      }
+    },
+    {
+      "id": "MLASIM0100",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "price": 378000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1005
+      }
+    },
+    {
+      "id": "MLASIM0101",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "price": 348000,
+      "currency_id": "ARS",
+      "condition": "used",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1006
+      }
+    },
+    {
+      "id": "MLASIM0010",
+      "title": "Funda Protectora Samsung Galaxy A17",
+      "price": 19800,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLASIM-ACC",
+      "seller": {
+        "id": 1002
+      }
+    },
+    {
+      "id": "MLASIM0102",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Negro",
+      "price": 283000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1011
+      }
+    },
+    {
+      "id": "MLASIM0103",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "price": 404000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1013
+      }
+    },
+    {
+      "id": "MLASIM0104",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "price": 420000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1015
+      }
+    },
+    {
+      "id": "MLASIM0105",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "price": 0,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1012
+      }
+    },
+    {
+      "id": "MLASIM0106",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "price": 474000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1006
+      }
+    },
+    {
+      "id": "MLASIM0107",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "price": 476000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1001
+      }
+    },
+    {
+      "id": "MLASIM0108",
+      "title": "Funda Protectora Samsung Galaxy A17",
+      "price": 19700,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLASIM-ACC",
+      "seller": {
+        "id": 1003
+      }
+    },
+    {
+      "id": "MLASIM0109",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Negro",
+      "price": 281000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1003
+      }
+    },
+    {
+      "id": "MLASIM0013",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Negro",
+      "price": 307000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1025
+      }
+    },
+    {
+      "id": "MLASIM0110",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Celeste",
+      "price": 450000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1007
+      }
+    },
+    {
+      "id": "MLASIM0111",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "price": 393000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1017
+      }
+    },
+    {
+      "id": "MLASIM0112",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "price": 523000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1005
+      }
+    },
+    {
+      "id": "MLASIM0113",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Negro",
+      "price": 298000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1007
+      }
+    },
+    {
+      "id": "MLASIM0114",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "price": 368000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1001
+      }
+    },
+    {
+      "id": "MLASIM0115",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "price": 508000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1002
+      }
+    },
+    {
+      "id": "MLASIM0116",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "price": 527000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1017
+      }
+    },
+    {
+      "id": "MLASIM0117",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "price": 589000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1005
+      }
+    },
+    {
+      "id": "MLASIM0118",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "price": 409000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1006
+      }
+    },
+    {
+      "id": "MLASIM0119",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "price": 362000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1015
+      }
+    },
+    {
+      "id": "MLASIM0120",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "price": 588000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1026
+      }
+    },
+    {
+      "id": "MLASIM0016",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Gris",
+      "price": 584000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1022
+      }
+    },
+    {
+      "id": "MLASIM0121",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Gris",
+      "price": 264000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1008
+      }
+    },
+    {
+      "id": "MLASIM0122",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "price": 588000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1003
+      }
+    },
+    {
+      "id": "MLASIM0123",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Gris",
+      "price": 283,
+      "currency_id": "USD",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1001
+      }
+    },
+    {
+      "id": "MLASIM0124",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "price": 515000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1021
+      }
+    },
+    {
+      "id": "MLASIM0125",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "price": 446000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1000
+      }
+    },
+    {
+      "id": "MLASIM0126",
+      "title": "Samsung Galaxy A17 4G 128GB 4GB RAM Celeste",
+      "price": 280000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1007
+      }
+    },
+    {
+      "id": "MLASIM0127",
+      "title": "Samsung Galaxy A17 5G 128GB 4GB RAM Celeste",
+      "price": 350000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1016
+      }
+    },
+    {
+      "id": "MLASIM0128",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Negro",
+      "price": 456000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1014
+      }
+    },
+    {
+      "id": "MLASIM0129",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Celeste",
+      "price": 485000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1002
+      }
+    },
+    {
+      "id": "MLASIM0130",
+      "title": "Samsung Galaxy A17 4G 256GB 8GB RAM Gris",
+      "price": 1420000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1004
+      }
+    },
+    {
+      "id": "MLASIM0131",
+      "title": "Samsung Galaxy A17 5G 256GB 8GB RAM Negro",
+      "price": 556000,
+      "currency_id": "ARS",
+      "condition": "new",
+      "category_id": "MLA1055",
+      "seller": {
+        "id": 1007
+      }
+    }
+  ]
+}
