@@ -3,9 +3,9 @@ import copy
 import pytest
 
 from etl.config import ErrorConfig, cargar_yaml, validar
-from etl.extract import ErrorExtraccion, valor_cotizacion
-from etl.extraer import extraer
-from etl.fuentes import FuenteArchivos
+from etl.api import ErrorExtraccion, valor_cotizacion
+from etl.extraction import extraer
+from etl.sources import FuenteArchivos
 
 
 @pytest.fixture

@@ -5,9 +5,9 @@ from datetime import datetime, timezone
 from google.cloud import bigquery
 
 from etl.config import cargar_secretos, cargar_yaml, validar
-from etl.extract import obtener_token
-from etl.extraer import extraer
-from etl.fuentes import FuenteArchivos, FuenteHTTP
+from etl.api import obtener_token
+from etl.extraction import extraer
+from etl.sources import FuenteArchivos, FuenteHTTP
 from etl.load import cargar_filas, serializar
 from etl.simulated import DATA_SOURCE, generar_publicaciones, generar_vendedores
 from etl.transform import (

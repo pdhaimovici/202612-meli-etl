@@ -1,6 +1,6 @@
-from etl.extract import ErrorExtraccion
-from etl.fuentes import MAXIMO_LOTE
-from etl.mapeo import mapear_publicacion
+from etl.api import ErrorExtraccion
+from etl.sources import MAXIMO_LOTE
+from etl.mapping import mapear_publicacion
 
 
 def _validar_monedas(config, fuente):

@@ -1,14 +1,14 @@
 import pytest
 import requests
 
-from etl import extract, http_client
-from etl.extract import (
+from etl import api, http_client
+from etl.api import (
     ErrorExtraccion,
     buscar_pagina,
     obtener_cotizacion,
     obtener_token,
 )
-from etl.fuentes import FuenteHTTP
+from etl.sources import FuenteHTTP
 
 
 class Respuesta:
@@ -207,7 +207,7 @@ def post(monkeypatch):
                 raise resultado
             return resultado
 
-        monkeypatch.setattr(extract.requests, "post", falso_post)
+        monkeypatch.setattr(api.requests, "post", falso_post)
         return llamadas
 
     return instalar
