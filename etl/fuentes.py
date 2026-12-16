@@ -1,8 +1,14 @@
 import json
 from pathlib import Path
 
-from etl.extract import ErrorExtraccion, buscar_pagina, obtener_cotizacion, valor_cotizacion
-from etl.http_client import get_registrado
+from etl.extract import (
+    ErrorExtraccion,
+    buscar_pagina,
+    leer_json,
+    obtener_cotizacion,
+    pedir,
+    valor_cotizacion,
+)
 
 MAXIMO_LOTE = 20
 DIRECTORIO_PRUEBA = Path("fixtures/api")
@@ -55,10 +61,10 @@ class FuenteHTTP:
 
     def monedas(self):
         ruta = self.config["api"]["endpoints"]["monedas"]
-        respuesta = get_registrado(self.config, ruta, token=self.token)
+        respuesta = pedir(self.config, ruta, token=self.token)
         if respuesta.status_code != 200:
             raise ErrorExtraccion("EXT-401", f"Monedas: HTTP {respuesta.status_code}")
-        return respuesta.json()
+        return leer_json(respuesta, tipo_esperado=list)
 
     def cotizacion(self):
         return obtener_cotizacion(self.config, self.token)
@@ -69,13 +75,12 @@ class FuenteHTTP:
     def detalle(self, ids):
         if len(ids) > MAXIMO_LOTE:
             raise ValueError(f"El detalle admite hasta {MAXIMO_LOTE} ids por llamada")
+        if not ids:
+            return []
         ruta = self.config["api"]["endpoints"].get("items_bulk", "/items/bulk")
-        respuesta = get_registrado(
+        respuesta = pedir(
             self.config, ruta, token=self.token, parametros={"ids": ",".join(ids)}
         )
         if respuesta.status_code != 200:
             raise ErrorExtraccion("EXT-301", f"Detalle: HTTP {respuesta.status_code}")
-        datos = respuesta.json()
-        if not isinstance(datos, list):
-            raise ErrorExtraccion("EXT-302", "Detalle: formato inesperado")
-        return datos
+        return leer_json(respuesta, "EXT-302", list)

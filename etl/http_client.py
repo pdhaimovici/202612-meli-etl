@@ -17,18 +17,22 @@ def _espera(intento, espera_base, espera_maxima, retry_after=None):
     return exponencial * random.uniform(0.5, 1.0)
 
 
-def get(config, ruta, token=None, parametros=None):
+def get(config, ruta, token=None, parametros=None, encabezados=None):
     url = config["api"]["base_url"] + ruta
     timeout = config["api"]["timeout_segundos"]
     maximo = config["reintentos"]["maximo"]
     espera_base = config["reintentos"]["espera_base_segundos"]
     espera_maxima = config["reintentos"]["espera_maxima_segundos"]
-    encabezados = {"Authorization": f"Bearer {token}"} if token else {}
+    cabeceras = {"Accept": "application/json"}
+    if token:
+        cabeceras["Authorization"] = f"Bearer {token}"
+    if encabezados:
+        cabeceras.update(encabezados)
 
     for intento in range(maximo + 1):
         try:
             respuesta = requests.get(
-                url, headers=encabezados, params=parametros, timeout=timeout
+                url, headers=cabeceras, params=parametros, timeout=timeout
             )
         except (requests.Timeout, requests.ConnectionError):
             if intento == maximo:

@@ -35,7 +35,7 @@ def generar_publicaciones(vendedores, cantidad=120, semilla=42):
             {
                 "item_id": f"MLASIM{i:06d}",
                 "seller_id": vendedor["seller_id"],
-                "titulo": f"Samsung Galaxy S24 128GB simulado {i}",
+                "titulo": f"Samsung Galaxy A17 128GB simulado {i}",
                 "moneda_publicacion": "ARS",
                 "precio_publicacion": azar.randint(900000, 1800000),
                 "condicion": "new",
