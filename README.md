@@ -76,11 +76,19 @@ etl/simulated.py	Generador simulado básico, rotulado SIMULATED
 etl/transform.py	Moneda, garantía, logística, atípicos y deduplicación
 etl/load.py	Carga a BigQuery
 etl/pipeline.py	Orquestador: un comando corre el ETL y registra la corrida
-sql/ddl.sql, sql/queries.sql	Las dos tablas y una consulta por pregunta
+sql/ddl.sql, sql/queries.sql	Las dos tablas (DDL) y una consulta por pregunta, rotuladas P1 a P5
 tools/generar_contratos.py	Genera las respuestas de prueba en fixtures/api
 fixtures/api/	Respuestas sintéticas con la forma de la API y sus casos borde (CASOS.md)
-tests/	Pruebas automáticas de la transformación
-notebooks/	Notebook con las cinco preguntas
+tests/	Pruebas automáticas: extracción (test_extraction.py), llamadas HTTP y token (test_http.py), transformación (test_transform.py)
+notebooks/	Notebook con las cinco preguntas, cada una con su título (Pregunta 1 a 5)
+
+Fuentes y flujo entre módulos. pipeline.py elige la fuente con --fuente y las tres terminan en el mismo proceso de transformación y carga:
+- simulada (por defecto): etl/simulated.py genera 120 filas rotuladas SIMULATED. No pasa por la extracción.
+- contrato: FuenteArchivos (etl/sources.py) lee las respuestas sintéticas de fixtures/api y las procesa con el mismo extraction.py y mapping.py que la fuente real. Rotulada SIMULATED.
+- real: FuenteHTTP (etl/sources.py) pide el token (etl/api.py) y llama a la API con los reintentos de etl/http_client.py. Rotulada API. No pudo ejecutarse por falta de credenciales aprobadas.
+Después de la extracción, todas pasan por transform.py y load.py hasta las tablas listings y logs_executions de BigQuery. config.py aporta la configuración y los secretos a todo el flujo.
+
+Autenticación. El token se pide en cada corrida con client_credentials (etl/api.py). No hay manejo de refresh token porque esa ruta no está implementada.
 
 Endpoints y acceso. Verificado el 15/12/2026, sin credenciales aprobadas:
 
