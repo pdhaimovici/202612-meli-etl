@@ -54,8 +54,7 @@ Estado al 16/12/2026. Cada premisa dice qué se asume, cómo se valida y qué se
 
 - **Nivel:** Decisión.
 - **Criterio:** el cliente del caso es un best seller; un best seller se explica mejor con un modelo masivo que con uno premium.
-- **Evidencia (la máxima encontrada; no es un ranking oficial):** prensa de noviembre de 2026 y listados de la plataforma muestran al A17 como continuador del A16, líder de ventas en 2026. No existe un ranking oficial por modelo.
-- **Variantes:** 4G, 5G y otras forman parte del universo. No se segmenta por red ni por color, para no dejar atributos parciales. El promedio de la pregunta 3 mezcla variantes de distinto precio y así se declara.
+- **Evidencia: artículos que destacan el Samsung Galacy A17 como lider de ventas en noviembre 2026 (enlace en Readme.md)
 - **Pendiente:** buscar los identificadores de línea y modelo del A17 en la API y validar con token cuántas publicaciones nuevas devuelve.
 
 ## P-07. Categoría de la publicación
@@ -126,7 +125,7 @@ Estado al 16/12/2026. Cada premisa dice qué se asume, cómo se valida y qué se
 
 - **Nivel:** Hipótesis.
 - El pedido de token usa el flujo `client_credentials`, documentado para recursos propios de la aplicación. Que alcance para leer búsquedas públicas en Argentina, y el formato exacto del pedido, no están verificados.
-- Según la documentación oficial, mientras la aplicación está en revisión (hasta 3 días hábiles) la emisión de tokens devuelve errores.
+- Según la documentación oficial, mientras la aplicación está en revisión, la emisión de tokens devuelve errores.
 
 ## P-18. Evidencia de acceso a la API (15/12/2026, sin credenciales aprobadas)
 
