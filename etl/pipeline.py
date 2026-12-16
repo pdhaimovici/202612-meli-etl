@@ -11,6 +11,7 @@ from etl.simulated import DATA_SOURCE, generar_publicaciones, generar_vendedores
 from etl.transform import (
     calcular_limites_atipicos,
     calcular_precio_usd,
+    deduplicar,
     nuevo_job_run,
     transformar_publicacion,
 )
@@ -25,8 +26,8 @@ def _ahora():
     return datetime.now(timezone.utc).replace(tzinfo=None, microsecond=0)
 
 
-def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio,
-                      estado, modelo_objetivo, extraidos, cargados,
+def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio, estado,
+                      modelo_objetivo, extraidos, descartados, cargados,
                       codigo_error=None, fuente=DATA_SOURCE):
     fin = _ahora()
     fila = {
@@ -38,7 +39,7 @@ def registrar_corrida(cliente, proyecto, dataset, tabla, job_run, inicio,
         "fuente": fuente,
         "modelo_objetivo": modelo_objetivo,
         "extraidos": extraidos,
-        "descartados": 0,
+        "descartados": descartados,
         "cargados": cargados,
         "codigo_error": codigo_error,
     }
@@ -64,6 +65,11 @@ def _extraer_real(config):
 EXTRACTORES = {"simulada": _extraer_simulado, "real": _extraer_real}
 
 
+def filtrar_nuevas(crudas, condicion_valor):
+    nuevas = [c for c in crudas if c.get("condicion") == condicion_valor]
+    return nuevas, len(crudas) - len(nuevas)
+
+
 def correr(cargar=True, fuente="simulada"):
     if fuente not in FUENTES:
         raise ValueError(f"Fuente desconocida: {fuente}")
@@ -75,20 +81,26 @@ def correr(cargar=True, fuente="simulada"):
     dataset = config["proyecto"]["dataset"]
     tablas = config["tablas"]
     modelo_objetivo = config["mercadolibre"]["modelo_objetivo"]
+    condicion_valor = config["mercadolibre"].get("condicion_valor", "new")
 
     job_run = nuevo_job_run()
     inicio = _ahora()
     cliente = None
     extraidos = 0
+    descartados = 0
     cargados = 0
 
     try:
         crudas, cotizacion = EXTRACTORES[fuente](config)
         extraidos = len(crudas)
 
+        crudas, duplicadas = deduplicar(crudas)
+        crudas, no_nuevas = filtrar_nuevas(crudas, condicion_valor)
+        descartados = duplicadas + no_nuevas
+
         precios_usd = [
             calcular_precio_usd(
-                c["precio_publicacion"], c["moneda_publicacion"], cotizacion
+                c.get("precio_publicacion"), c.get("moneda_publicacion"), cotizacion
             )
             for c in crudas
         ]
@@ -104,18 +116,19 @@ def correr(cargar=True, fuente="simulada"):
             cargados = cargar_filas(
                 cliente, proyecto, dataset, tablas["listings"], serializar(listings)
             )
-            estado = "EMPTY" if extraidos == 0 else "SUCCESS"
+            estado = "EMPTY" if not listings else "SUCCESS"
             registrar_corrida(
                 cliente, proyecto, dataset, tablas["logs_executions"],
-                job_run, inicio, estado, modelo_objetivo, extraidos, cargados,
-                fuente=rotulo_fuente,
+                job_run, inicio, estado, modelo_objetivo,
+                extraidos, descartados, cargados, fuente=rotulo_fuente,
             )
     except Exception as error:
         if cargar and cliente is not None:
             try:
                 registrar_corrida(
                     cliente, proyecto, dataset, tablas["logs_executions"],
-                    job_run, inicio, "FAILED", modelo_objetivo, extraidos, cargados,
+                    job_run, inicio, "FAILED", modelo_objetivo,
+                    extraidos, descartados, cargados,
                     codigo_error=getattr(error, "codigo", CODIGO_ERROR_GENERICO),
                     fuente=rotulo_fuente,
                 )
@@ -123,7 +136,12 @@ def correr(cargar=True, fuente="simulada"):
                 print("No se pudo registrar la corrida fallida", file=sys.stderr)
         raise
 
-    return {"job_run": job_run, "extraidos": extraidos, "cargados": cargados}
+    return {
+        "job_run": job_run,
+        "extraidos": extraidos,
+        "descartados": descartados,
+        "cargados": cargados,
+    }
 
 
 if __name__ == "__main__":

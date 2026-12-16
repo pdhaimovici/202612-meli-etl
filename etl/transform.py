@@ -1,10 +1,18 @@
+import unicodedata
+
+def _normalizar(texto):
+    sin_tildes = unicodedata.normalize("NFKD", texto)
+    return "".join(c for c in sin_tildes if not unicodedata.combining(c)).lower().strip()
+
+
 def clasificar_garantia(garantia_cruda):
-    if garantia_cruda is None:
+    if garantia_cruda is None or not str(garantia_cruda).strip():
         return "desconocido"
-    texto = garantia_cruda.lower()
-    if "sin garantía" in texto:
+    texto = _normalizar(str(garantia_cruda))
+    negaciones = ("sin garantia", "no tiene garantia", "no incluye garantia", "no posee garantia")
+    if any(n in texto for n in negaciones):
         return "no"
-    if "garantía" in texto:
+    if "garantia" in texto:
         return "si"
     return "desconocido"
 
@@ -90,7 +98,8 @@ def nuevo_job_run():
 
 def transformar_publicacion(crudo, cotizacion_ars_usd, job_run, data_source, limites):
     moneda = crudo["moneda_publicacion"]
-    precio = crudo["precio_publicacion"]
+    precio = crudo.get("precio_publicacion")
+    precio = precio if isinstance(precio, (int, float)) and precio > 0 else None
     precio_usd = calcular_precio_usd(precio, moneda, cotizacion_ars_usd)
     return {
         "job_run": job_run,
@@ -115,3 +124,14 @@ def transformar_publicacion(crudo, cotizacion_ars_usd, job_run, data_source, lim
         "ventas_declaradas": crudo["ventas_declaradas"],
         "data_source": data_source,
     }
+
+def deduplicar(crudas):
+    vistos = set()
+    unicas = []
+    for c in crudas:
+        clave = c.get("item_id")
+        if clave is None or clave in vistos:
+            continue
+        vistos.add(clave)
+        unicas.append(c)
+    return unicas, len(crudas) - len(unicas)
