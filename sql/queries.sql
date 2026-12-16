@@ -29,6 +29,7 @@ ventas_por_vendedor AS (
   FROM meli.listings
   WHERE job_run = (SELECT job_run FROM ultima)
     AND ventas_declaradas IS NOT NULL
+    AND seller_id IS NOT NULL
   GROUP BY seller_id
 )
 SELECT ROUND(AVG(ventas), 2) AS promedio_ventas_por_vendedor, COUNT(*) AS vendedores_con_dato
